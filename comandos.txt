@@ -26,3 +26,12 @@ git commit -m "backup"
 
 # Cargar cambios al repositorio
 git push origin main
+
+# Para guardar cambios en el archivo .py
+# Command + S
+
+# Para detener todo lo que esté lanzando la consola
+# Command + C
+
+# Correr aplicación
+# streamlit run app.py
