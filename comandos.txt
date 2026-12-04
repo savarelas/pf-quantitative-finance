@@ -31,7 +31,9 @@ git push origin main
 # Command + S
 
 # Para detener todo lo que esté lanzando la consola
-# Command + C
+# Control + C
 
 # Correr aplicación
 # streamlit run app.py
+
+# 
